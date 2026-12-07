@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤 Weather Forecast</h1>
+            <p>Discover the weather around you</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+          
+            <button id="searchBtn">Search</button>
+            <button id="locationBtn" title="Use my location">📍</button>
+        </section>
+
+        <p id="message"></p>
+
+        <!-- Weather Dashboard -->
+        <main id="weatherDisplay" class="weather-display hidden">
+
+            <div class="location">
+                <h2 id="cityName">City Name</h2>
+                <p id="date"></p>
+            </div>
+
+            <div class="current-weather">
+
+                <img id="weatherIcon" src="https://thumbs.dreamstime.com/b/weather-icon-represents-various-atmospheric-conditions-such-as-sun-rain-clouds-snow-visual-format-327044801.jpg" height="100" alt="Weather icon">
+
+                <div>
+                    <h1 id="temperature">--°C</h1>
+                    <p id="description">Weather condition</p>
+                    <p id="feelsLike">Feels like: --°C</p>
+                </div>
+
+            </div>
+
+            <div class="unit-box">
+                <button id="unitBtn">Switch to °F</button>
+            </div>
+
+            <!-- Weather Details -->
+            <h3>Today's Weather Details</h3>
+
+            <div class="weather-grid">
+
+                <div class="weather-card">
+                    <span>💧</span>
+                    <h4>Humidity</h4>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌬️</span>
+                    <h4>Wind Speed</h4>
+                    <p id="wind">-- m/s</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌡️</span>
+                    <h4>Pressure</h4>
+                    <p id="pressure">-- hPa</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>👁️</span>
+                    <h4>Visibility</h4>
+                    <p id="visibility">-- km</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>☁️</span>
+                    <h4>Cloudiness</h4>
+                    <p id="clouds">--%</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌡️</span>
+                    <h4>Minimum Temp</h4>
+                    <p id="minTemp">--°C</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🔥</span>
+                    <h4>Maximum Temp</h4>
+                    <p id="maxTemp">--°C</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🧭</span>
+                    <h4>Wind Direction</h4>
+                    <p id="windDirection">--</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌅</span>
+                    <h4>Sunrise</h4>
+                    <p id="sunrise">--</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌇</span>
+                    <h4>Sunset</h4>
+                    <p id="sunset">--</p>
+                </div>
+                <div class="weather-card">
+                    <span>🌧️</span>
+                    <h4>Rainfall (Last 1 Hour)</h4>
+                    <p id="rain">-- mm</p>
+                </div>
+                
+
+                
+                <!-- Snow Information -->
+                <div class="weather-card">
+                    <span>❄️</span>
+                    <h4>Snowfall (Last 1 Hour)</h4>
+                    <p id="snow">-- mm</p>
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Powered by OpenWeatherMap API</p>
+        </footer>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
